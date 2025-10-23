@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "name": "iqra",
+  "version": "1.0.0",
+  "description": "this is my first project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "hii"
+  },
+  "author": "iqra",
+  "license": "ISC"
+}
